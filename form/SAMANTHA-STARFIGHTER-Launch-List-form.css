@@ -1,20 +1,20 @@
 @import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Instrument+Sans:wght@400;600&display=swap");
-/* SAMANTHA STARFIGHTER: Launch List form. Paste in the GHL form's Advanced > Custom CSS. Matches the coming soon page. */
+/* SAMANTHA STARFIGHTER: Launch List form. Loaded by an @import line in the GHL form's Custom CSS, so edits here go live on their own. Matches the coming soon page. */
 html, body, #app, .hl-app, .hl_form-builder--main, .ghl-form-wrap { background: transparent !important; }
 html, body { margin: 0 !important; overflow: hidden !important; }
 #_builder-form#_builder-form { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; max-width: 100% !important; font-family: "Instrument Sans", system-ui, sans-serif !important; }
 #_builder-form#_builder-form .form-side { width: 100% !important; min-height: 0 !important; justify-content: flex-start !important; padding: 0 !important; }
 #_builder-form#_builder-form .fields-container:not(:has(.form-field-wrapper)) { display: none !important; }
 
-/* Layout: name | email | button, consent underneath */
-#_builder-form#_builder-form .fields-container:has(.form-field-wrapper) { display: grid !important; grid-template-columns: 1fr 1fr auto !important; gap: 14px 12px !important; margin: 0 !important; padding: 3px !important; }
+/* Layout: first | last, then email | button, consent underneath */
+#_builder-form#_builder-form .fields-container:has(.form-field-wrapper) { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 14px 12px !important; margin: 0 !important; padding: 3px !important; }
 #_builder-form#_builder-form .form-field-wrapper { width: auto !important; max-width: none !important; min-width: 0 !important; margin: 0 !important; padding: 0 !important; order: 1; }
 #_builder-form#_builder-form .form-field-wrapper:has(.button-element) { order: 2; }
 #_builder-form#_builder-form .form-field-wrapper:has(.terms-and-conditions) { order: 3; grid-column: 1 / -1; }
 #_builder-form#_builder-form .form-field-container, #_builder-form#_builder-form .field-container, #_builder-form#_builder-form .form-builder--item, #_builder-form#_builder-form .form-builder--btn-submit > div { margin: 0 !important; padding: 0 !important; }
 #_builder-form#_builder-form .field-label, #_builder-form#_builder-form .email-input svg { display: none !important; }
 
-/* Name and email */
+/* Text fields */
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control { width: 100% !important; height: 50px !important; margin: 0 !important; padding: 0 16px !important; background: #1A2439 !important; border: 2px solid #8E94A2 !important; border-radius: 6px !important; box-shadow: none !important; outline: none !important; font: 400 17px "Instrument Sans", system-ui, sans-serif !important; color: #F6F5F2 !important; }
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control::placeholder { color: #B8BDC8 !important; opacity: 1; font: 400 17px "Instrument Sans", system-ui, sans-serif !important; }
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control:hover { border-color: #C6CAD4 !important; }
