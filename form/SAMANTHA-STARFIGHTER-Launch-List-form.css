@@ -12,7 +12,9 @@ html, body { margin: 0 !important; overflow: hidden !important; }
 #_builder-form#_builder-form .form-field-wrapper:has(.button-element) { order: 2; }
 #_builder-form#_builder-form .form-field-wrapper:has(.terms-and-conditions) { order: 3; grid-column: 1 / -1; }
 #_builder-form#_builder-form .form-field-container, #_builder-form#_builder-form .field-container, #_builder-form#_builder-form .form-builder--item, #_builder-form#_builder-form .form-builder--btn-submit > div { margin: 0 !important; padding: 0 !important; }
-#_builder-form#_builder-form .field-label, #_builder-form#_builder-form .email-input svg { display: none !important; }
+/* Labels are hidden visually but still read out by screen readers */
+#_builder-form#_builder-form .field-label, #_builder-form#_builder-form .form-builder--item > label { position: absolute !important; width: 1px !important; height: 1px !important; margin: -1px !important; padding: 0 !important; overflow: hidden !important; clip-path: inset(50%) !important; white-space: nowrap !important; }
+#_builder-form#_builder-form .email-input svg { display: none !important; }
 
 /* Text fields */
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control { width: 100% !important; height: 50px !important; margin: 0 !important; padding: 0 16px !important; background: #1A2439 !important; border: 2px solid #8E94A2 !important; border-radius: 6px !important; box-shadow: none !important; outline: none !important; font: 400 17px "Instrument Sans", system-ui, sans-serif !important; color: #F6F5F2 !important; }
