@@ -19,8 +19,12 @@ html, body { margin: 0 !important; overflow: hidden !important; }
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control::placeholder { color: #B8BDC8 !important; opacity: 1; font: 400 17px "Instrument Sans", system-ui, sans-serif !important; }
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control:hover { border-color: #C6CAD4 !important; }
 #_builder-form#_builder-form#_builder-form .form-builder--item input.form-control:focus { border-color: #FF6B75 !important; box-shadow: 0 0 0 1px #FF6B75 !important; }
-/* GHL hard-codes 35px of icon space on the email field; pull the text back in line */
-#_builder-form#_builder-form#_builder-form .email-input input.form-control { text-indent: -19px !important; }
+/* GHL hard-codes 35px of icon space on the email field, so the box is drawn on the wrapper and the input is pulled left inside it */
+#_builder-form#_builder-form .email-input { display: block !important; height: 50px !important; background: #1A2439 !important; border: 2px solid #8E94A2 !important; border-radius: 6px !important; overflow: hidden !important; }
+#_builder-form#_builder-form .email-input:hover { border-color: #C6CAD4 !important; }
+#_builder-form#_builder-form .email-input:focus-within { border-color: #FF6B75 !important; box-shadow: 0 0 0 1px #FF6B75 !important; }
+#_builder-form#_builder-form .email-input-wrapper { display: block !important; width: 100% !important; }
+#_builder-form#_builder-form#_builder-form .form-builder--item .email-input input.form-control, #_builder-form#_builder-form#_builder-form .form-builder--item .email-input input.form-control:focus { width: calc(100% + 19px) !important; max-width: none !important; height: 46px !important; margin: 0 0 0 -19px !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: transparent !important; }
 #_builder-form input.form-control:-webkit-autofill { -webkit-text-fill-color: #F6F5F2 !important; -webkit-box-shadow: 0 0 0 60px #1A2439 inset !important; caret-color: #F6F5F2; }
 
 /* Button: same shape as the follow buttons */
