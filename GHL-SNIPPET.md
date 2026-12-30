@@ -11,3 +11,9 @@ GHL: sub-account **Samantha Starfighter** > Sites > Websites > Samantha Starfigh
 1. In `mlp-repo-factory`, edit `repos/samantha-starfighter/embed.html` and bump `v` in `version.json`.
 2. Commit and push to main. Visitors get the change within about 5 minutes.
 3. If the text or links changed, update the `<noscript>` copy in `ghl-snippet.html`, re-paste it in GHL and publish.
+
+## Privacy Policy page (/privacy-policy)
+Same website > **Privacy Policy** page > one Custom HTML/Javascript element holding the contents of `ghl-snippet-privacy.html`. Edit `privacy.html`, bump `privacy` in `version.json`, and re-paste the snippet if the text changed.
+
+## Launch list form
+GHL form **Samantha Starfighter - Launch List** (`jVVke0xf52NxpBEqmBGm`): first name, last name, email, consent box, all required. Its Custom CSS is one `@import` line pointing to `form/SAMANTHA-STARFIGHTER-Launch-List-form.css` in this repo. If you add or remove fields, adjust the iframe heights in `embed.html`.
