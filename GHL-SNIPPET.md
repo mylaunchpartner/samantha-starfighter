@@ -17,3 +17,6 @@ Same website > **Privacy Policy** page > one Custom HTML/Javascript element hold
 
 ## Launch list form
 GHL form **Samantha Starfighter - Launch List** (`jVVke0xf52NxpBEqmBGm`): first name, last name, email, consent box, all required. Its Custom CSS is an `@import` line pointing to `form/SAMANTHA-STARFIGHTER-Launch-List-form.css` in this repo, plus one `#_builder-form { ... }` rule. Keep that rule: without it GHL wraps the CSS in its own block and the import stops working. If you add or remove fields, adjust the iframe heights in `embed.html`.
+
+## To do
+The privacy link in `embed.html` points to the GitHub Pages copy (`privacy.html`) until the GHL Privacy Policy page has its snippet. Then switch it back to `https://samanthastarfighter.com/privacy-policy`.
