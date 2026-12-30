@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&family=Instrument+Sans:wght@400;600&display=swap");
+/* SAMANTHA STARFIGHTER: Launch List form. Paste in the GHL form's Advanced > Custom CSS. Matches the coming soon page. */
+html, body, #app, .hl-app, .hl_form-builder--main, .ghl-form-wrap { background: transparent !important; }
+html, body { margin: 0 !important; overflow: hidden !important; }
+#_builder-form#_builder-form { background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; padding: 0 !important; margin: 0 !important; max-width: 100% !important; font-family: "Instrument Sans", system-ui, sans-serif !important; }
+#_builder-form#_builder-form .form-side { width: 100% !important; min-height: 0 !important; justify-content: flex-start !important; padding: 0 !important; }
+#_builder-form#_builder-form .fields-container:not(:has(.form-field-wrapper)) { display: none !important; }
+
+/* Layout: name | email | button, consent underneath */
+#_builder-form#_builder-form .fields-container:has(.form-field-wrapper) { display: grid !important; grid-template-columns: 1fr 1fr auto !important; gap: 14px 12px !important; margin: 0 !important; padding: 3px !important; }
+#_builder-form#_builder-form .form-field-wrapper { width: auto !important; max-width: none !important; min-width: 0 !important; margin: 0 !important; padding: 0 !important; order: 1; }
+#_builder-form#_builder-form .form-field-wrapper:has(.button-element) { order: 2; }
+#_builder-form#_builder-form .form-field-wrapper:has(.terms-and-conditions) { order: 3; grid-column: 1 / -1; }
+#_builder-form#_builder-form .form-field-container, #_builder-form#_builder-form .field-container, #_builder-form#_builder-form .form-builder--item, #_builder-form#_builder-form .form-builder--btn-submit > div { margin: 0 !important; padding: 0 !important; }
+#_builder-form#_builder-form .field-label, #_builder-form#_builder-form .email-input svg { display: none !important; }
+
+/* Name and email */
+#_builder-form#_builder-form#_builder-form .form-builder--item input.form-control { width: 100% !important; height: 50px !important; margin: 0 !important; padding: 0 16px !important; background: #1A2439 !important; border: 2px solid #8E94A2 !important; border-radius: 6px !important; box-shadow: none !important; outline: none !important; font: 400 17px "Instrument Sans", system-ui, sans-serif !important; color: #F6F5F2 !important; }
+#_builder-form#_builder-form#_builder-form .form-builder--item input.form-control::placeholder { color: #B8BDC8 !important; opacity: 1; font: 400 17px "Instrument Sans", system-ui, sans-serif !important; }
+#_builder-form#_builder-form#_builder-form .form-builder--item input.form-control:hover { border-color: #C6CAD4 !important; }
+#_builder-form#_builder-form#_builder-form .form-builder--item input.form-control:focus { border-color: #FF6B75 !important; box-shadow: 0 0 0 1px #FF6B75 !important; }
+/* GHL hard-codes 35px of icon space on the email field; pull the text back in line */
+#_builder-form#_builder-form#_builder-form .email-input input.form-control { text-indent: -19px !important; }
+#_builder-form input.form-control:-webkit-autofill { -webkit-text-fill-color: #F6F5F2 !important; -webkit-box-shadow: 0 0 0 60px #1A2439 inset !important; caret-color: #F6F5F2; }
+
+/* Button: same shape as the follow buttons */
+#_builder-form#_builder-form .button-element { width: 100% !important; height: 50px !important; min-height: 50px !important; margin: 0 !important; padding: 0 26px !important; background: #F6F5F2 !important; border: 2px solid #F6F5F2 !important; border-radius: 6px !important; box-shadow: none !important; white-space: nowrap !important; }
+#_builder-form#_builder-form .button-element * { margin: 0 !important; font-family: "Instrument Sans", system-ui, sans-serif !important; font-size: 17px !important; font-weight: 600 !important; line-height: 1 !important; color: #10182B !important; }
+#_builder-form#_builder-form .button-element:hover { background: #C32E39 !important; border-color: #C32E39 !important; }
+#_builder-form#_builder-form .button-element:hover * { color: #fff !important; }
+#_builder-form#_builder-form .button-element:focus-visible { outline: 3px solid #FF6B75 !important; outline-offset: 0 !important; }
+
+/* Consent */
+#_builder-form#_builder-form .checkbox-container { display: flex !important; align-items: flex-start !important; gap: 12px !important; margin: 0 !important; }
+#_builder-form#_builder-form .checkbox-container label { flex: 1 1 auto; margin: 0 !important; padding: 0 !important; cursor: pointer; }
+#_builder-form#_builder-form .terms-text-container, #_builder-form#_builder-form .terms-text-container * { margin: 0 !important; font-family: "Instrument Sans", system-ui, sans-serif !important; font-size: 15px !important; font-weight: 400 !important; line-height: 1.45 !important; color: #C6CAD4 !important; text-align: left !important; }
+#_builder-form#_builder-form#_builder-form input[type=checkbox] { flex: 0 0 22px !important; width: 22px !important; height: 22px !important; margin: 0 !important; background: #1A2439 !important; border: 2px solid #8E94A2 !important; border-radius: 4px !important; cursor: pointer; }
+#_builder-form#_builder-form#_builder-form input[type=checkbox]:checked { background: #C32E39 !important; border-color: #C32E39 !important; }
+#_builder-form#_builder-form#_builder-form input[type=checkbox]:checked::after { left: 5px !important; top: 0 !important; width: 7px !important; height: 13px !important; }
+#_builder-form#_builder-form#_builder-form input[type=checkbox]:focus-visible { outline: 3px solid #FF6B75 !important; outline-offset: 2px !important; }
+
+/* "Required" tags sit inside the field, so nothing jumps */
+#_builder-form#_builder-form .field-container, #_builder-form#_builder-form .form-builder--item { position: relative !important; }
+#_builder-form#_builder-form .error { position: absolute !important; left: auto !important; right: 10px !important; top: 25px !important; transform: translateY(-50%); width: auto !important; margin: 0 !important; padding: 5px 9px !important; background: #C32E39 !important; border: 0 !important; border-radius: 4px !important; font-size: 0 !important; line-height: 1 !important; pointer-events: none; z-index: 2; }
+#_builder-form#_builder-form .error::after { content: "Required"; font: 600 13px "Instrument Sans", system-ui, sans-serif; color: #fff; }
+#_builder-form#_builder-form .form-builder--item:has(input[type=email]) .error::after { content: "Valid email needed"; }
+#_builder-form#_builder-form .form-builder--item:has(input[type=checkbox]) .error { position: static !important; display: inline-block !important; transform: none; margin: 8px 0 0 34px !important; }
+#_builder-form#_builder-form .form-builder--item:has(input[type=checkbox]) .error::after { content: "Please check the box to join"; }
+
+/* Thank-you message */
+#_builder-form#_builder-form:has(.thank-you-message) { padding: 0 3px !important; }
+#_builder-form#_builder-form .thank-you-message, #_builder-form#_builder-form .thank-you-message > div, #_builder-form#_builder-form .thank-you-message > div > div { max-width: none !important; width: auto !important; margin: 0 !important; padding: 0 !important; background: transparent !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; text-align: left !important; }
+#_builder-form#_builder-form .thank-you-message p { margin: 0 !important; font-family: "Instrument Sans", system-ui, sans-serif !important; font-size: 17px !important; line-height: 1.5 !important; color: #C6CAD4 !important; text-align: left !important; }
+#_builder-form#_builder-form .thank-you-message p:first-child { font-family: "Archivo", system-ui, sans-serif !important; font-stretch: 125%; font-weight: 800 !important; font-size: 28px !important; line-height: 1.2 !important; letter-spacing: -.015em; color: #F6F5F2 !important; margin-bottom: 6px !important; }
+
+@media (max-width: 599px) {
+  #_builder-form#_builder-form .fields-container:has(.form-field-wrapper) { grid-template-columns: 1fr !important; }
+  #_builder-form#_builder-form .form-field-wrapper:has(.terms-and-conditions) { order: 2; }
+  #_builder-form#_builder-form .form-field-wrapper:has(.button-element) { order: 3; }
+}
